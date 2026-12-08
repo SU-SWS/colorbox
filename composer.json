@@ -1,0 +1,30 @@
+{
+    "name": "su-sws/colorbox",
+    "description": "jQuery lightbox and modal window plugin. Packaged as a Drupal library for the drupal/colorbox module (2.2+).",
+    "type": "drupal-library",
+    "keywords": [
+        "colorbox",
+        "lightbox",
+        "modal",
+        "jquery-plugin"
+    ],
+    "homepage": "https://github.com/SU-SWS/colorbox",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jack Moore",
+            "homepage": "http://www.jacklmoore.com"
+        },
+        {
+            "name": "Paul McKibben",
+            "homepage": "https://www.turbojettech.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/TurbojetTechnologies/colorbox/issues",
+        "source": "https://github.com/SU-SWS/colorbox"
+    },
+    "require": {
+        "composer/installers": "^1.2 || ^2.0"
+    }
+}
